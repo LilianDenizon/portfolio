@@ -41,7 +41,7 @@ const ETAPES = [
     "title": "BTS SIO SISR",
     "place": "Lycée Henri Wallon",
     "full": "2ème année de BTS SIO, option SISR (en cours)",
-    "text": "Solutions d'infrastructure, systèmes et réseaux. TP de supervision, de répartition de charge, de téléphonie IP, de conteneurisation et d'automatisation. Stage SIEM-XDR prévu chez RUBIKA début 2027.",
+    "text": "Solutions d'infrastructure, systèmes et réseaux. TP de réseau, de haute disponibilité, de supervision, de conteneurisation, d'automatisation et de cybersécurité. Stage SIEM-XDR prévu chez RUBIKA début 2027.",
     "tags": [
       "Ansible",
       "Zabbix",
