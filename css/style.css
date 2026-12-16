@@ -340,3 +340,6 @@ a.skill:focus-visible{outline-offset:-2px}
 .gc a:hover{background:var(--accent);border-color:var(--accent);color:var(--fond)}
 @media(min-width:800px){.gcs{grid-template-columns:repeat(2,1fr);gap:20px}}
 @media(min-width:1920px){.gcs{grid-template-columns:repeat(3,1fr)}}
+
+/* texte réservé aux lecteurs d'écran */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
