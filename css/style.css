@@ -312,12 +312,14 @@ a.skill:focus-visible{outline-offset:-2px}
 
 /* fond : cercles pleins sombres qui dérivent, en flou */
 .fond-cercles{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.fond-cercles i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.3;will-change:transform;animation:derive 28s ease-in-out infinite alternate}
-.fond-cercles i:nth-child(1){width:46vmax;height:46vmax;left:-12vmax;top:-10vmax;background:#3b2a6b}
-.fond-cercles i:nth-child(2){width:34vmax;height:34vmax;right:-8vmax;top:12vh;background:#2a2548;animation-duration:34s;animation-delay:-8s}
-.fond-cercles i:nth-child(3){width:28vmax;height:28vmax;left:30vw;bottom:-12vmax;background:#5f4f8f;animation-duration:30s;animation-delay:-14s}
-.fond-cercles i:nth-child(4){width:20vmax;height:20vmax;left:8vw;top:55vh;background:#2a2548;animation-duration:38s;animation-delay:-20s}
-.fond-cercles i:nth-child(5){width:16vmax;height:16vmax;right:18vw;bottom:8vh;background:#3b2a6b;animation-duration:26s;animation-delay:-4s}
-@keyframes derive{0%{transform:translate(0,0) scale(1)}50%{transform:translate(9vw,7vh) scale(1.12)}100%{transform:translate(-7vw,12vh) scale(.92)}}
+.fond-cercles i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;will-change:transform;animation:derive 12s ease-in-out infinite alternate}
+.fond-cercles i:nth-child(1){width:46vmax;height:46vmax;left:-12vmax;top:-10vmax;background:#c9a7e8}
+.fond-cercles i:nth-child(2){width:34vmax;height:34vmax;right:-8vmax;top:12vh;background:#b58fdc;animation-duration:15s;animation-delay:-5s}
+.fond-cercles i:nth-child(3){width:32vmax;height:32vmax;left:30vw;bottom:-12vmax;background:#d9bdf2;animation-duration:10s;animation-delay:-3s}
+@keyframes derive{0%{transform:translate(0,0) scale(1)}50%{transform:translate(14vw,10vh) scale(1.15)}100%{transform:translate(-12vw,16vh) scale(.9)}}
 @media(prefers-reduced-motion:reduce){.fond-cercles i{animation:none!important}}
 @media print{.fond-cercles{display:none}}
+/* titre d'accueil masqué à l'écran, conservé pour les lecteurs d'écran et le référencement */
+.hero h1{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.hero{row-gap:0}
+.hero .lead{margin-top:0}
