@@ -319,7 +319,3 @@ a.skill:focus-visible{outline-offset:-2px}
 @keyframes derive{0%{transform:translate(0,0) scale(1)}50%{transform:translate(14vw,10vh) scale(1.15)}100%{transform:translate(-12vw,16vh) scale(.9)}}
 @media(prefers-reduced-motion:reduce){.fond-cercles i{animation:none!important}}
 @media print{.fond-cercles{display:none}}
-/* titre d'accueil masqué à l'écran, conservé pour les lecteurs d'écran et le référencement */
-.hero h1{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-.hero{row-gap:0}
-.hero .lead{margin-top:0}
