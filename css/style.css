@@ -207,8 +207,6 @@ a.skill:focus-visible{outline-offset:-2px}
 .hero .lead{animation-delay:.3s}.hero .cta{animation-delay:.4s}.hero .loc{animation-delay:.5s}.term{animation-delay:.35s}
 .ph .lb,.ph h1,.ph p{animation:rise .7s var(--ease-out) both}
 .ph h1{animation-delay:.08s}.ph p{animation-delay:.18s}
-.js .rv{opacity:0;transform:translateY(20px);transition:opacity .6s var(--ease-out),transform .6s var(--ease-out);transition-delay:calc(var(--i,0)*70ms)}
-.js .rv.in{opacity:1;transform:none}
 .js .hero h1:not(.split),.js .ph h1:not(.split){opacity:0}
 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding:.12em .02em .1em;margin:-.12em -.02em -.1em}
 .wi{display:inline-block;transform:translateY(40%);opacity:0;animation:wordup .5s var(--ease-out) forwards;animation-delay:calc(.1s + var(--d,0)*70ms)}

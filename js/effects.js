@@ -37,28 +37,6 @@
       h.classList.add('split');
     });
 
-    /* 2. Apparition au défilement, en cascade */
-    var sel = '.sec .hd,.sec .indice,.sec .card,.sec .skill,.sec .tab,.sec .lst li,.sec .tags,.sec>p,.sec .about .txt>p';
-    var els = [].slice.call(d.querySelectorAll(sel)), groupes = new Map();
-    els.forEach(function (e) {
-      var p = e.parentNode, n = groupes.get(p) || 0; groupes.set(p, n + 1);
-      e.classList.add('rv'); e.style.setProperty('--i', Math.min(n, 6));
-    });
-    var io = new IntersectionObserver(function (en) {
-      en.forEach(function (x) {
-        if (!x.isIntersecting) return;
-        var e = x.target; io.unobserve(e); e.classList.add('in');
-        setTimeout(function () { e.classList.remove('rv', 'in'); e.style.removeProperty('--i'); }, 1500);
-      });
-    }, { threshold: .12, rootMargin: '0px 0px -6% 0px' });
-    els.forEach(function (e) { io.observe(e); });
-
-    /* 3. Lignes de séparation qui se dessinent */
-    var io2 = new IntersectionObserver(function (en) {
-      en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('seen'); io2.unobserve(x.target); } });
-    }, { threshold: 0 });
-    d.querySelectorAll('.sec').forEach(function (s) { io2.observe(s); });
-
     /* 4. Effet "décodage" des titres de section */
     function brouiller(h) {
       if (!h) return;
