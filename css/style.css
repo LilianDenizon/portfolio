@@ -355,7 +355,7 @@ a.skill:focus-visible{outline-offset:-2px}
 .tgl:hover{color:var(--beige)}
 .tgl .soleil{display:none}
 [data-theme=dark] .tgl .lune{display:none}[data-theme=dark] .tgl .soleil{display:block}
-@media(min-width:800px){.tgl{justify-content:center}.tgl .t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
+@media(min-width:800px){.tgl{justify-content:center}}
 
 /* thème sombre */
 [data-theme=dark]{
@@ -388,3 +388,10 @@ a.skill:focus-visible{outline-offset:-2px}
 .gc a:hover{background:var(--accent);border-color:var(--accent);color:var(--fond)}
 @media(min-width:800px){.gcs{grid-template-columns:repeat(2,1fr);gap:20px}}
 @media(min-width:1920px){.gcs{grid-template-columns:repeat(3,1fr)}}
+
+/* bouton de thème dans l'en-tête, à gauche du menu sur téléphone */
+.tgl .t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hdr .wrap nav.main{order:1}
+.hdr .wrap .tgl{order:2;justify-content:center;width:44px;margin-left:auto}
+.hdr .wrap .burger{order:3;margin-left:-12px}
+@media(min-width:800px){.hdr .wrap .tgl{margin-left:0}}
