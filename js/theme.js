@@ -1,8 +1,8 @@
-// Thème clair / sombre : suit le réglage de l'appareil, puis le choix du visiteur.
+// Thème clair par défaut ; le sombre s'active par le bouton et reste mémorisé.
 (function () {
   var root = document.documentElement, cle = 'theme', tc;
   function lu() { try { return localStorage.getItem(cle); } catch (e) { return null; } }
-  function sombre() { var v = lu(); return v ? v === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; }
+  function sombre() { return lu() === 'dark'; }
   function appliquer(d) {
     root.setAttribute('data-theme', d ? 'dark' : 'light');
     tc = tc || document.querySelector('meta[name=theme-color]');
