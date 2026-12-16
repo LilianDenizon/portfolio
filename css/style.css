@@ -319,3 +319,33 @@ a.skill:focus-visible{outline-offset:-2px}
 @keyframes derive{0%{transform:translate(0,0) scale(1)}50%{transform:translate(14vw,10vh) scale(1.15)}100%{transform:translate(-12vw,16vh) scale(.9)}}
 @media(prefers-reduced-motion:reduce){.fond-cercles i{animation:none!important}}
 @media print{.fond-cercles{display:none}}
+/* téléphone : cercles plus petits et moins flous */
+@media(max-width:799px){
+  .fond-cercles i{filter:blur(36px)}
+  .fond-cercles i:nth-child(1){width:56vw;height:56vw;left:-18vw;top:-8vw}
+  .fond-cercles i:nth-child(2){width:44vw;height:44vw;right:-14vw;top:34vh}
+  .fond-cercles i:nth-child(3){width:38vw;height:38vw;left:22vw;bottom:-8vw}
+  @keyframes derive{0%{transform:translate(0,0) scale(1)}50%{transform:translate(10vw,6vh) scale(1.1)}100%{transform:translate(-8vw,10vh) scale(.92)}}
+}
+
+/* téléphone : les listes deviennent des cartes */
+@media(max-width:799px){
+  .skill,.card:not(.tpc):not(.stage):not(.detail):not(.ct),.lst li,.tab{background:var(--bandeau);border:1px solid var(--trait);border-radius:10px;box-shadow:0 1px 2px rgba(30,27,36,.05)}
+  .skill{margin-top:12px;padding:16px 44px 16px 16px}
+  .skill:first-child{margin-top:0}
+  .skill:hover{padding-left:16px}
+  .skill::after{opacity:.8;top:50%;margin-top:-7px;right:18px;transform:rotate(45deg)}
+  .card:not(.tpc):not(.stage):not(.detail):not(.ct){padding:20px;margin-top:12px}
+  .card.xc:hover{border-top-color:var(--trait)}
+  .tchc{gap:0}
+  .tchc .xc:first-child{margin-top:0}
+  .lst li{padding:14px 16px;gap:12px}
+  .lst li+li{margin-top:10px}
+  .lst li::before{margin-top:.85em}
+  .tabs{gap:12px}
+  .tab{border-left:1px solid var(--trait);padding:16px}
+  .tab[aria-selected=true]{border-color:var(--accent);background:var(--carte)}
+  .tab .dot,.tab.past .dot{display:none}
+  .stage .lst li{background:var(--bandeau)}
+  .stage+.stage{margin-top:16px!important}
+}
