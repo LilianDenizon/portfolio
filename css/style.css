@@ -312,10 +312,10 @@ a.skill:focus-visible{outline-offset:-2px}
 
 /* fond : cercles pleins sombres qui dérivent, en flou */
 .fond-cercles{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.fond-cercles i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;will-change:transform;animation:derive 12s ease-in-out infinite alternate}
-.fond-cercles i:nth-child(1){width:46vmax;height:46vmax;left:-12vmax;top:-10vmax;background:#c9a7e8}
-.fond-cercles i:nth-child(2){width:34vmax;height:34vmax;right:-8vmax;top:12vh;background:#b58fdc;animation-duration:15s;animation-delay:-5s}
-.fond-cercles i:nth-child(3){width:32vmax;height:32vmax;left:30vw;bottom:-12vmax;background:#d9bdf2;animation-duration:10s;animation-delay:-3s}
+.fond-cercles i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.75;will-change:transform;animation:derive 12s ease-in-out infinite alternate}
+.fond-cercles i:nth-child(1){width:46vmax;height:46vmax;left:-12vmax;top:-10vmax;background:#e6dff7}
+.fond-cercles i:nth-child(2){width:34vmax;height:34vmax;right:-8vmax;top:12vh;background:#ddd3f3;animation-duration:15s;animation-delay:-5s}
+.fond-cercles i:nth-child(3){width:32vmax;height:32vmax;left:30vw;bottom:-12vmax;background:#eee9fa;animation-duration:10s;animation-delay:-3s}
 @keyframes derive{0%{transform:translate(0,0) scale(1)}50%{transform:translate(14vw,10vh) scale(1.15)}100%{transform:translate(-12vw,16vh) scale(.9)}}
 @media(prefers-reduced-motion:reduce){.fond-cercles i{animation:none!important}}
 @media print{.fond-cercles{display:none}}
