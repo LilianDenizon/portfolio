@@ -10,7 +10,7 @@
   function start() {
     var ctx = cv.getContext('2d'), dpr = Math.min(devicePixelRatio || 1, 2);
     var W, H, noeuds = [], liens = [], paquets = [];
-    var ACCENT = '183,156,232', VERT = '159,224,180';
+    var ACCENT = '95,79,143', VERT = '95,79,143';
 
     function construire() {
       W = innerWidth; H = innerHeight;
