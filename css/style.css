@@ -350,35 +350,6 @@ a.skill:focus-visible{outline-offset:-2px}
   .stage+.stage{margin-top:16px!important}
 }
 
-/* bouton de thème */
-.tgl{display:flex;min-height:44px;min-width:44px;align-items:center;gap:10px;font-size:15px;color:var(--doux);transition:color var(--t-fast)}
-.tgl:hover{color:var(--beige)}
-.tgl .soleil{display:none}
-[data-theme=dark] .tgl .lune{display:none}[data-theme=dark] .tgl .soleil{display:block}
-@media(min-width:800px){.tgl{justify-content:center}}
-
-/* thème sombre */
-[data-theme=dark]{
-  --fond:#15121c;--bandeau:#1d1a27;--carte:#252032;--trait:#38324a;
-  --beige:#ece8f4;--doux:#b1aac0;--accent:#b9acdb;
-  color-scheme:dark
-}
-[data-theme=dark] .hdr{background:rgba(29,26,39,.92)}
-[data-theme=dark] .skill:hover,[data-theme=dark] .tab:hover,[data-theme=dark] .tch li a:hover{background:rgba(185,172,219,.09)}
-[data-theme=dark] .tab.past{border-color:rgba(185,172,219,.5)}
-[data-theme=dark] .tab.past .dot{background:rgba(185,172,219,.65)}
-[data-theme=dark] .term{background:#0e0c13;--trait:#2f2b3a}
-[data-theme=dark] .fond-cercles i{opacity:.55}
-[data-theme=dark] .fond-cercles i:nth-child(1){background:#3a2d63}
-[data-theme=dark] .fond-cercles i:nth-child(2){background:#2f2552}
-[data-theme=dark] .fond-cercles i:nth-child(3){background:#41336d}
-@media print{[data-theme=dark]{--fond:#fff;--bandeau:#fff;--carte:#fff;--trait:#999;--beige:#000;--doux:#000;--accent:#000}}
-
-/* compétences regroupées par thème */
-.grp{margin-bottom:36px}
-.grp:last-child{margin-bottom:0}
-.grp>.tpg-t{margin-top:0}
-
 /* compétences : une carte par thème */
 .gcs{display:grid;gap:16px}
 .gc{background:var(--bandeau);border:1px solid var(--trait);border-radius:8px;padding:24px}
@@ -388,10 +359,3 @@ a.skill:focus-visible{outline-offset:-2px}
 .gc a:hover{background:var(--accent);border-color:var(--accent);color:var(--fond)}
 @media(min-width:800px){.gcs{grid-template-columns:repeat(2,1fr);gap:20px}}
 @media(min-width:1920px){.gcs{grid-template-columns:repeat(3,1fr)}}
-
-/* bouton de thème dans l'en-tête, à gauche du menu sur téléphone */
-.tgl .t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.hdr .wrap nav.main{order:1}
-.hdr .wrap .tgl{order:2;justify-content:center;width:44px;margin-left:auto}
-.hdr .wrap .burger{order:3;margin-left:-12px}
-@media(min-width:800px){.hdr .wrap .tgl{margin-left:0}}
